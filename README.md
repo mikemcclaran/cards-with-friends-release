@@ -3,12 +3,13 @@
 A virtual card table for 2–4 friends. Play any card game you already know, with voice and video. The game doesn't
 enforce rules; you do, like at a real table.
 
-This page is for friends testing the game. It holds only the installer and updates.
+This repository holds the game's automatic updates. The installer is on the game's private itch.io page; the
+friend who invited you sends the link and a download key.
 
 ## Install (Windows 10 or 11)
 
-1. Download **[CardsWithFriends-win-Setup.exe](https://github.com/mikemcclaran/cards-with-friends-release/releases/latest/download/CardsWithFriends-win-Setup.exe)**
-   and run it. You only do this once.
+1. Open the itch.io link from your invite, download **CardsWithFriends-win-Setup.exe** and run it. You only do this
+   once; after that the game updates itself.
 2. Windows may say **"Windows protected your PC"**, because the game isn't signed. Click **More info**, then
    **Run anyway**.
 3. The game installs for your Windows user only (no administrator needed), adds **Cards with Friends** to the Start
